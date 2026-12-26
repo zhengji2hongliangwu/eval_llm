@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="508" viewBox="0 0 840 508">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="18" y="28" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a">路由 2B 模型：job106 按路由类别综合准确率（附样本数）</text>
+<line x1="705.0" y1="42" x2="705.0" y2="484" stroke="#ef4444" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="709.0" y="38" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="11" fill="#ef4444">KPI 95%</text>
+<text x="222" y="70.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">chat(n=27)</text>
+<rect x="230" y="52" width="500" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="230" y="52" width="444.5" height="26" rx="4" fill="#6366f1"/>
+<text x="680.5" y="70.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">88.9%</text>
+<text x="222" y="106.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">brightness(n=108)</text>
+<rect x="230" y="88" width="500" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="230" y="88" width="356.5" height="26" rx="4" fill="#6366f1"/>
+<text x="592.5" y="106.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">71.3%</text>
+<text x="222" y="142.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">volume(n=187)</text>
+<rect x="230" y="124" width="500" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="230" y="124" width="342.0" height="26" rx="4" fill="#6366f1"/>
+<text x="578.0" y="142.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">68.4%</text>
+<text x="222" y="178.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">general_knowledge(n=27)</text>
+<rect x="230" y="160" width="500" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="230" y="160" width="333.5" height="26" rx="4" fill="#6366f1"/>
+<text x="569.5" y="178.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">66.7%</text>
+<text x="222" y="214.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">chassis(n=139)</text>
+<rect x="230" y="196" width="500" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="230" y="196" width="302.0" height="26" rx="4" fill="#6366f1"/>
+<text x="538.0" y="214.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">60.4%</text>
+<text x="222" y="250.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">system(n=240)</text>
+<rect x="230" y="232" width="500" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="230" y="232" width="271.0" height="26" rx="4" fill="#6366f1"/>
+<text x="507.0" y="250.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">54.2%</text>
+<text x="222" y="286.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">stop(n=27)</text>
+<rect x="230" y="268" width="500" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="230" y="268" width="259.5" height="26" rx="4" fill="#6366f1"/>
+<text x="495.5" y="286.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">51.9%</text>
+<text x="222" y="322.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">temporal_knowledge(n=27)</text>
+<rect x="230" y="304" width="500" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="230" y="304" width="240.5" height="26" rx="4" fill="#6366f1"/>
+<text x="476.5" y="322.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">48.1%</text>
+<text x="222" y="358.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">app(n=81)</text>
+<rect x="230" y="340" width="500" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="230" y="340" width="240.5" height="26" rx="4" fill="#6366f1"/>
+<text x="476.5" y="358.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">48.1%</text>
+<text x="222" y="394.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">manipulator(n=27)</text>
+<rect x="230" y="376" width="500" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="230" y="376" width="240.5" height="26" rx="4" fill="#6366f1"/>
+<text x="476.5" y="394.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">48.1%</text>
+<text x="222" y="430.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">navigate(n=110)</text>
+<rect x="230" y="412" width="500" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="230" y="412" width="50.0" height="26" rx="4" fill="#6366f1"/>
+<text x="286.0" y="430.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">10.0%</text>
+<text x="222" y="466.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">clarify(n=27)</text>
+<rect x="230" y="448" width="500" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="230" y="448" width="1.0" height="26" rx="4" fill="#6366f1"/>
+<text x="237.0" y="466.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">0.0%</text>
+</svg>

@@ -26,3 +26,7 @@ bin-release/
 **.air
 **.ipa
 **.apk
+
+data/
+minio_data/
+.env

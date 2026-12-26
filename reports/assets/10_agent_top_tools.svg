@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="508" viewBox="0 0 820 508">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="18" y="28" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Agent 数据集 ds20 期望工具 Top12</text>
+<text x="182" y="70.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">system_app_adjust_brightness</text>
+<rect x="190" y="52" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="52" width="433.3" height="26" rx="4" fill="#6366f1"/>
+<text x="629.3" y="70.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">237 次</text>
+<text x="182" y="106.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">system_app_adjust_volume</text>
+<rect x="190" y="88" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="88" width="320.0" height="26" rx="4" fill="#6366f1"/>
+<text x="516.0" y="106.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">175 次</text>
+<text x="182" y="142.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">youtube_get_playback_state</text>
+<rect x="190" y="124" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="124" width="294.4" height="26" rx="4" fill="#6366f1"/>
+<text x="490.4" y="142.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">161 次</text>
+<text x="182" y="178.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">youtube_open</text>
+<rect x="190" y="160" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="160" width="287.1" height="26" rx="4" fill="#6366f1"/>
+<text x="483.1" y="178.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">157 次</text>
+<text x="182" y="214.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">gui_home</text>
+<rect x="190" y="196" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="196" width="283.4" height="26" rx="4" fill="#6366f1"/>
+<text x="479.4" y="214.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">155 次</text>
+<text x="182" y="250.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">system_app_set_auto_brightness</text>
+<rect x="190" y="232" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="232" width="254.1" height="26" rx="4" fill="#6366f1"/>
+<text x="450.1" y="250.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">139 次</text>
+<text x="182" y="286.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">robot_turn</text>
+<rect x="190" y="268" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="268" width="241.4" height="26" rx="4" fill="#6366f1"/>
+<text x="437.4" y="286.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">132 次</text>
+<text x="182" y="322.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">spotify_get_playback_state</text>
+<rect x="190" y="304" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="304" width="241.4" height="26" rx="4" fill="#6366f1"/>
+<text x="437.4" y="322.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">132 次</text>
+<text x="182" y="358.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">gui_observe</text>
+<rect x="190" y="340" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="340" width="226.7" height="26" rx="4" fill="#6366f1"/>
+<text x="422.7" y="358.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">124 次</text>
+<text x="182" y="394.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">runtime_stop</text>
+<rect x="190" y="376" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="376" width="224.9" height="26" rx="4" fill="#6366f1"/>
+<text x="420.9" y="394.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">123 次</text>
+<text x="182" y="430.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">gui_back</text>
+<rect x="190" y="412" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="412" width="219.4" height="26" rx="4" fill="#6366f1"/>
+<text x="415.4" y="430.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">120 次</text>
+<text x="182" y="466.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">robot_move</text>
+<rect x="190" y="448" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="448" width="217.6" height="26" rx="4" fill="#6366f1"/>
+<text x="413.6" y="466.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">119 次</text>
+</svg>

@@ -1,0 +1,16 @@
+.git
+.gitignore
+__pycache__
+**/__pycache__
+*.pyc
+data
+minio_data
+logs
+output
+outputs
+.swanlab
+swanlog
+*.log
+*.csv
+test
+eval/test

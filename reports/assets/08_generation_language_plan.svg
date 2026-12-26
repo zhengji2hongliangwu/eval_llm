@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="292" viewBox="0 0 820 292">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="18" y="28" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a">本轮泛化生成计划的语种配额（合计 1000 条/类）</text>
+<text x="182" y="70.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">zh-CN</text>
+<rect x="190" y="52" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="52" width="416.0" height="26" rx="4" fill="#0ea5e9"/>
+<text x="612.0" y="70.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">160 条</text>
+<text x="182" y="106.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">en-US</text>
+<rect x="190" y="88" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="88" width="468.0" height="26" rx="4" fill="#0ea5e9"/>
+<text x="664.0" y="106.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">180 条</text>
+<text x="182" y="142.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">en-GB</text>
+<rect x="190" y="124" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="124" width="442.0" height="26" rx="4" fill="#0ea5e9"/>
+<text x="638.0" y="142.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">170 条</text>
+<text x="182" y="178.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">de-DE</text>
+<rect x="190" y="160" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="160" width="442.0" height="26" rx="4" fill="#0ea5e9"/>
+<text x="638.0" y="178.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">170 条</text>
+<text x="182" y="214.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">es-ES</text>
+<rect x="190" y="196" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="196" width="416.0" height="26" rx="4" fill="#0ea5e9"/>
+<text x="612.0" y="214.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">160 条</text>
+<text x="182" y="250.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">fr-FR</text>
+<rect x="190" y="232" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="232" width="416.0" height="26" rx="4" fill="#0ea5e9"/>
+<text x="612.0" y="250.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">160 条</text>
+</svg>

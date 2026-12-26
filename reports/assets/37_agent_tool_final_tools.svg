@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="796" viewBox="0 0 860 796">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="18" y="28" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Agent 工具调用达标验收：样本数≥50 的测试工具覆盖</text>
+<text x="232" y="70.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">system_app_adjust_brightness(n=170, 99%)</text>
+<rect x="240" y="52" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="52" width="425.0" height="26" rx="4" fill="#6366f1"/>
+<text x="671.0" y="70.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">170.0 条</text>
+<text x="232" y="106.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">system_app_set_auto_brightness(n=108, 100%)</text>
+<rect x="240" y="88" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="88" width="270.0" height="26" rx="4" fill="#6366f1"/>
+<text x="516.0" y="106.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">108.0 条</text>
+<text x="232" y="142.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">system_app_set_dark_mode(n=101, 99%)</text>
+<rect x="240" y="124" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="124" width="252.5" height="26" rx="4" fill="#6366f1"/>
+<text x="498.5" y="142.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">101.0 条</text>
+<text x="232" y="178.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">youtube_get_playback_state(n=101, 99%)</text>
+<rect x="240" y="160" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="160" width="252.5" height="26" rx="4" fill="#6366f1"/>
+<text x="498.5" y="178.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">101.0 条</text>
+<text x="232" y="214.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">system_app_adjust_volume(n=90, 99%)</text>
+<rect x="240" y="196" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="196" width="225.0" height="26" rx="4" fill="#6366f1"/>
+<text x="471.0" y="214.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">90.0 条</text>
+<text x="232" y="250.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">runtime_stop(n=87, 98%)</text>
+<rect x="240" y="232" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="232" width="217.5" height="26" rx="4" fill="#6366f1"/>
+<text x="463.5" y="250.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">87.0 条</text>
+<text x="232" y="286.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">gui_home(n=83, 100%)</text>
+<rect x="240" y="268" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="268" width="207.5" height="26" rx="4" fill="#6366f1"/>
+<text x="453.5" y="286.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">83.0 条</text>
+<text x="232" y="322.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">spotify_get_playback_state(n=82, 100%)</text>
+<rect x="240" y="304" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="304" width="205.0" height="26" rx="4" fill="#6366f1"/>
+<text x="451.0" y="322.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">82.0 条</text>
+<text x="232" y="358.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">youtube_open(n=80, 99%)</text>
+<rect x="240" y="340" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="340" width="200.0" height="26" rx="4" fill="#6366f1"/>
+<text x="446.0" y="358.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">80.0 条</text>
+<text x="232" y="394.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">screen_get_settings(n=80, 100%)</text>
+<rect x="240" y="376" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="376" width="200.0" height="26" rx="4" fill="#6366f1"/>
+<text x="446.0" y="394.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">80.0 条</text>
+<text x="232" y="430.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">robot_turn(n=74, 100%)</text>
+<rect x="240" y="412" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="412" width="185.0" height="26" rx="4" fill="#6366f1"/>
+<text x="431.0" y="430.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">74.0 条</text>
+<text x="232" y="466.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">system_app_set_volume(n=72, 97%)</text>
+<rect x="240" y="448" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="448" width="180.0" height="26" rx="4" fill="#6366f1"/>
+<text x="426.0" y="466.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">72.0 条</text>
+<text x="232" y="502.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">system_app_set_wifi_enabled(n=63, 100%)</text>
+<rect x="240" y="484" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="484" width="157.5" height="26" rx="4" fill="#6366f1"/>
+<text x="403.5" y="502.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">63.0 条</text>
+<text x="232" y="538.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">robot_move(n=61, 97%)</text>
+<rect x="240" y="520" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="520" width="152.5" height="26" rx="4" fill="#6366f1"/>
+<text x="398.5" y="538.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">61.0 条</text>
+<text x="232" y="574.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">system_app_set_brightness(n=59, 100%)</text>
+<rect x="240" y="556" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="556" width="147.5" height="26" rx="4" fill="#6366f1"/>
+<text x="393.5" y="574.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">59.0 条</text>
+<text x="232" y="610.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">volume_get_volume(n=59, 97%)</text>
+<rect x="240" y="592" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="592" width="147.5" height="26" rx="4" fill="#6366f1"/>
+<text x="393.5" y="610.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">59.0 条</text>
+<text x="232" y="646.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">system_app_set_bluetooth_enabled(n=57, 98%)</text>
+<rect x="240" y="628" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="628" width="142.5" height="26" rx="4" fill="#6366f1"/>
+<text x="388.5" y="646.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">57.0 条</text>
+<text x="232" y="682.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">youtube_search(n=55, 100%)</text>
+<rect x="240" y="664" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="664" width="137.5" height="26" rx="4" fill="#6366f1"/>
+<text x="383.5" y="682.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">55.0 条</text>
+<text x="232" y="718.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">system_app_restore_last_volume(n=51, 98%)</text>
+<rect x="240" y="700" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="700" width="127.5" height="26" rx="4" fill="#6366f1"/>
+<text x="373.5" y="718.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">51.0 条</text>
+<text x="232" y="754.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">spotify_open(n=50, 98%)</text>
+<rect x="240" y="736" width="510" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="240" y="736" width="125.0" height="26" rx="4" fill="#6366f1"/>
+<text x="371.0" y="754.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">50.0 条</text>
+</svg>

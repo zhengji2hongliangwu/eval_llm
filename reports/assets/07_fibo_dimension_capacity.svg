@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="400" viewBox="0 0 820 400">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="18" y="28" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a">fibo_llm_eval 泛化维度可选值数量（9 维 70 项）</text>
+<text x="182" y="70.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">speaker (说话人对象)</text>
+<rect x="190" y="52" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="52" width="416.0" height="26" rx="4" fill="#f59e0b"/>
+<text x="612.0" y="70.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">12 项</text>
+<text x="182" y="106.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">tone (语气/情绪)</text>
+<rect x="190" y="88" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="88" width="312.0" height="26" rx="4" fill="#f59e0b"/>
+<text x="508.0" y="106.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">9 项</text>
+<text x="182" y="142.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">occupation (职业/工作语境)</text>
+<rect x="190" y="124" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="124" width="346.7" height="26" rx="4" fill="#f59e0b"/>
+<text x="542.7" y="142.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">10 项</text>
+<text x="182" y="178.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">scene (场景/环境)</text>
+<rect x="190" y="160" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="160" width="346.7" height="26" rx="4" fill="#f59e0b"/>
+<text x="542.7" y="178.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">10 项</text>
+<text x="182" y="214.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">asr_noise (ASR/口语噪声)</text>
+<rect x="190" y="196" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="196" width="208.0" height="26" rx="4" fill="#f59e0b"/>
+<text x="404.0" y="214.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">6 项</text>
+<text x="182" y="250.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">time_expression (时间表达)</text>
+<rect x="190" y="232" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="232" width="138.7" height="26" rx="4" fill="#f59e0b"/>
+<text x="334.7" y="250.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">4 项</text>
+<text x="182" y="286.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">utterance_genre (表达体裁/句式)</text>
+<rect x="190" y="268" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="268" width="312.0" height="26" rx="4" fill="#f59e0b"/>
+<text x="508.0" y="286.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">9 项</text>
+<text x="182" y="322.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">context_state (会话上下文状态)</text>
+<rect x="190" y="304" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="304" width="208.0" height="26" rx="4" fill="#f59e0b"/>
+<text x="404.0" y="322.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">6 项</text>
+<text x="182" y="358.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">distractor (干扰与复杂表达)</text>
+<rect x="190" y="340" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="340" width="138.7" height="26" rx="4" fill="#f59e0b"/>
+<text x="334.7" y="358.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">4 项</text>
+</svg>

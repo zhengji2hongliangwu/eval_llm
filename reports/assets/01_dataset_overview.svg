@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="292" viewBox="0 0 820 292">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="18" y="28" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a">当前 eval_llm 关键数据集样本规模</text>
+<text x="182" y="70.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">ds16 路由(200)</text>
+<rect x="190" y="52" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="52" width="9.2" height="26" rx="4" fill="#3b82f6"/>
+<text x="205.2" y="70.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">200</text>
+<text x="182" y="106.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">ds18 路由 单轮</text>
+<rect x="190" y="88" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="88" width="225.0" height="26" rx="4" fill="#3b82f6"/>
+<text x="421.0" y="106.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">4878</text>
+<text x="182" y="142.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">ds19 路由 审核通过</text>
+<rect x="190" y="124" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="124" width="440.7" height="26" rx="4" fill="#3b82f6"/>
+<text x="636.7" y="142.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">9556</text>
+<text x="182" y="178.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">ds22 job103 英单轮</text>
+<rect x="190" y="160" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="160" width="46.1" height="26" rx="4" fill="#3b82f6"/>
+<text x="242.1" y="178.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">1000</text>
+<text x="182" y="214.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">ds24 job105 英多轮</text>
+<rect x="190" y="196" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="196" width="46.1" height="26" rx="4" fill="#3b82f6"/>
+<text x="242.1" y="214.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">1000</text>
+<text x="182" y="250.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">ds20 Agent 审核通过</text>
+<rect x="190" y="232" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="232" width="218.7" height="26" rx="4" fill="#3b82f6"/>
+<text x="414.7" y="250.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">4742</text>
+</svg>

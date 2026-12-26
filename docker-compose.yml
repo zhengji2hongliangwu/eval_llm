@@ -1,0 +1,77 @@
+version: "3.8"
+
+services:
+  eval-platform:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        PIP_INDEX_URL: ${PIP_INDEX_URL:-https://pypi.tuna.tsinghua.edu.cn/simple}
+        PIP_TRUSTED_HOST: ${PIP_TRUSTED_HOST:-pypi.tuna.tsinghua.edu.cn}
+    image: eval-llm-platform:latest
+    container_name: eval-llm-platform
+    restart: unless-stopped
+    ports:
+      - "${EVAL_PLATFORM_PORT:-8090}:8000"
+    environment:
+      TZ: Asia/Shanghai
+      PLATFORM_DATA_DIR: /app/data
+      PLATFORM_EXAMPLES_DIR: /app/examples
+      LOCAL_FILE_ROOTS: /app/data/local:/app/examples
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-200}
+      RUN_WORKERS: ${RUN_WORKERS:-2}
+      ENABLE_MOCK_MODEL: ${ENABLE_MOCK_MODEL:-1}
+      # 可选：首次启动自动写入一个真实模型配置
+      DEFAULT_LLM_BASE_URL: ${DEFAULT_LLM_BASE_URL:-}
+      DEFAULT_LLM_API_KEY: ${DEFAULT_LLM_API_KEY:-}
+      DEFAULT_LLM_MODEL: ${DEFAULT_LLM_MODEL:-}
+      DEFAULT_LLM_NAME: ${DEFAULT_LLM_NAME:-默认模型}
+      # MinIO（compose 内置服务，默认自动建 bucket）
+      MINIO_ENDPOINT: http://minio:9000
+      MINIO_ACCESS_KEY: ${MINIO_ROOT_USER:-minioadmin}
+      MINIO_SECRET_KEY: ${MINIO_ROOT_PASSWORD:-minioadmin}
+      MINIO_BUCKET: ${MINIO_BUCKET:-eval-datasets}
+      # 阿里云 OSS（可选，在 .env 中配置）
+      OSS_ENDPOINT: ${OSS_ENDPOINT:-}
+      OSS_BUCKET: ${OSS_BUCKET:-}
+      OSS_ACCESS_KEY_ID: ${OSS_ACCESS_KEY_ID:-}
+      OSS_ACCESS_KEY_SECRET: ${OSS_ACCESS_KEY_SECRET:-}
+      # SwanLab 结果上报（Token 默认值可通过 SWANLAB_TOKEN 覆盖）
+      SWANLAB_TOKEN: ${SWANLAB_TOKEN:-Zu2D1H0CeWLxCwlGZjg7H}
+      SWANLAB_PROJECT: ${SWANLAB_PROJECT:-eval-studio}
+      SWANLAB_WORKSPACE: ${SWANLAB_WORKSPACE:-}
+      SWANLAB_MODE: ${SWANLAB_MODE:-online}
+      SWANLAB_AUTO_PUSH: ${SWANLAB_AUTO_PUSH:-0}
+    volumes:
+      - ./data:/app/data
+      - ./examples:/app/examples:ro
+    depends_on:
+      minio:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  minio:
+    # 默认使用可直接访问的镜像源；若网络可访问 Docker Hub 可改为 minio/minio:RELEASE.2025-04-22T22-12-26Z
+    image: ${MINIO_IMAGE:-registry.cn-hangzhou.aliyuncs.com/mdpublic/mingdaoyun-minio:RELEASE.2025-04-22T22-12-26Z}
+    container_name: eval-platform-minio
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-minioadmin}
+    ports:
+      - "${MINIO_API_PORT:-19000}:9000"
+      - "${MINIO_CONSOLE_PORT:-19001}:9001"
+    volumes:
+      - ./minio_data:/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://127.0.0.1:9000/minio/health/live"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 10s

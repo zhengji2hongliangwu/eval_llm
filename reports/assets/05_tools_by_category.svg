@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="400" viewBox="0 0 820 400">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="18" y="28" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a">fibo_llm_eval 各路由大类可绑定工具数量</text>
+<text x="182" y="70.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">app</text>
+<rect x="190" y="52" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="52" width="452.2" height="26" rx="4" fill="#8b5cf6"/>
+<text x="648.2" y="70.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">165 个</text>
+<text x="182" y="106.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">system</text>
+<rect x="190" y="88" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="88" width="43.8" height="26" rx="4" fill="#8b5cf6"/>
+<text x="239.8" y="106.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">16 个</text>
+<text x="182" y="142.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">navigate</text>
+<rect x="190" y="124" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="124" width="30.1" height="26" rx="4" fill="#8b5cf6"/>
+<text x="226.1" y="142.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">11 个</text>
+<text x="182" y="178.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">brightness</text>
+<rect x="190" y="160" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="160" width="27.4" height="26" rx="4" fill="#8b5cf6"/>
+<text x="223.4" y="178.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">10 个</text>
+<text x="182" y="214.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">volume</text>
+<rect x="190" y="196" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="196" width="19.2" height="26" rx="4" fill="#8b5cf6"/>
+<text x="215.2" y="214.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">7 个</text>
+<text x="182" y="250.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">chassis</text>
+<rect x="190" y="232" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="232" width="11.0" height="26" rx="4" fill="#8b5cf6"/>
+<text x="207.0" y="250.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">4 个</text>
+<text x="182" y="286.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">manipulator</text>
+<rect x="190" y="268" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="268" width="11.0" height="26" rx="4" fill="#8b5cf6"/>
+<text x="207.0" y="286.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">4 个</text>
+<text x="182" y="322.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">robot</text>
+<rect x="190" y="304" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="304" width="11.0" height="26" rx="4" fill="#8b5cf6"/>
+<text x="207.0" y="322.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">4 个</text>
+<text x="182" y="358.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" text-anchor="end" fill="#334155">stop</text>
+<rect x="190" y="340" width="520" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="190" y="340" width="2.7" height="26" rx="4" fill="#8b5cf6"/>
+<text x="198.7" y="358.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12" fill="#0f172a">1 个</text>
+</svg>
